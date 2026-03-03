@@ -1,0 +1,27 @@
+<h2>Bem-vindo, {{ nome_logado }}</h2>
+
+<p><strong>Total de usuários:</strong> {{ total_usuarios }}</p>
+
+<table border="1">
+    <tr>
+        <th>Nome</th>
+        <th>CPF</th>
+        <th>Email</th>
+        <th>Idade</th>
+        <th>Ações</th>
+    </tr>
+
+    {% for usuario in usuarios %}
+    <tr>
+        <td>{{ usuario.nome }}</td>
+        <td>{{ usuario.cpf }}</td>
+        <td>{{ usuario.email }}</td>
+        <td>{{ usuario.idade }}</td>
+        <td>
+            <a href="{{ url_for('excluir_usuario', id=usuario.id) }}">Excluir</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+<a href="{{ url_for('logout') }}">Sair</a>

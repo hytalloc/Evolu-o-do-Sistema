@@ -1,0 +1,10 @@
+[
+    {
+        "id": "1b031014-677f-44d3-a95a-1641d3c495f4",
+        "nome": "hytallo",
+        "cpf": "00000000000",
+        "email": "admin@tech.com",
+        "idade": "18",
+        "senha": "scrypt:32768:8:1$tEe522ZkR04VW5oR$fa1367143ca3c4e37703a66ce8e48d471014d2d8925dd70dcafddae3002b51b137fa096a58362c0b39f431e9660b18e1beecafc18c421012f9d1c021cd3b6d3b"
+    }
+]
